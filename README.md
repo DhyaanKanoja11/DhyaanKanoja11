@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Dhyaan%20Dharmesh%20Kanoja&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Systems%20%E2%80%A2%20Cybersecurity&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=BF91F3&background=0D1117&center=true&vCenter=true&width=600&lines=Understanding+systems+from+the+inside+out;Learning+cybersecurity+actively%2C+one+layer+at+a+time;Learn+deliberately.+Build+with+intent." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=BF91F3&background=0D1117&center=true&vCenter=true&width=900&height=50&lines=Understanding+systems+from+the+inside+out;Learning+cybersecurity+actively%2C+one+layer+at+a+time;Learn+deliberately.+Build+with+intent." alt="Typing SVG" />
 </a>
 
 <br/>
