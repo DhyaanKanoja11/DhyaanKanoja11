@@ -50,32 +50,6 @@
 
 <br/>
 
-## 💼 Experience
-
-<table>
-<tr>
-<td>🔎</td>
-<td><b>Engineering Intern — Cyfocus</b><br/><sub>Security evaluation projects</sub></td>
-</tr>
-<tr>
-<td>📝</td>
-<td><b>Content Development Intern — Reducate.ai</b></td>
-</tr>
-<tr>
-<td>🎨</td>
-<td><b>UI/UX Intern — AdmitKard</b></td>
-</tr>
-<tr>
-<td>🛡️</td>
-<td><b>Core Member — Kavach</b><br/><sub>VIT Bhopal's Cybersecurity Community</sub></td>
-</tr>
-<tr>
-<td>🎓</td>
-<td><b>B.Tech, Computer Science & Engineering</b><br/><sub>Cyber Security & Digital Forensics — VIT Bhopal University</sub></td>
-</tr>
-</table>
-
-<br/>
 
 ## 🔦 Featured Project
 
