@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Dhyaan%20Dharmesh%20Kanoja&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Systems%20%E2%80%A2%20Cybersecurity&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Dhyaan%20Dharmesh%20Kanoja&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Systems%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Open%20Source&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=BF91F3&background=0D1117&center=true&vCenter=true&width=900&height=50&lines=Understanding+systems+from+the+inside+out;Learning+cybersecurity+actively%2C+one+layer+at+a+time;Learn+deliberately.+Build+with+intent." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=BF91F3&background=0D1117&center=true&vCenter=true&width=900&height=50&lines=Understanding+systems+from+the+inside+out;Security+tooling+that+ships+%E2%80%94+not+just+studies;Learn+deliberately.+Build+with+intent." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,7 +21,7 @@
 > I focus on understanding systems from the inside out.
 > I care more about correctness, structure, and fundamentals than trends or buzzwords.
 > I build things to learn how they actually work.
-> Currently learning cybersecurity actively — hands-on labs, CTFs, and real-world security tooling, one layer at a time.
+> Currently deep in security tooling — shipping real CLI tools, MCP servers, and hands-on lab work.
 
 <br/>
 
@@ -29,6 +29,7 @@
 
 <div align="center">
 
+![Go](https://img.shields.io/badge/Systems_CLI-Go-7c3aed?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Backend%20Logic-Python-7c3aed?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/Database--Driven-MySQL-7c3aed?style=flat-square&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Systems-Linux-7c3aed?style=flat-square&logo=linux&logoColor=white)
@@ -41,6 +42,7 @@
 
 ## 🛠️ What I Actually Do
 
+- 🔦 Ship Go CLI tools and MCP servers for developer security workflows
 - 🐍 Build Python projects with clear logic and documentation
 - 🗄️ Work with MySQL-backed applications
 - 🔐 Maintain a personal cybersecurity home lab *(Kali Linux, Metasploitable 2, Nmap, Wireshark, Burp Suite basics)*
@@ -75,6 +77,28 @@
 
 <br/>
 
+## 🔦 Featured Project
+
+<div align="center">
+
+[![Lantern](https://img.shields.io/badge/Lantern-MCP%20Server%20%2B%20Security%20CLI-7c3aed?style=for-the-badge&logo=go&logoColor=white)](https://github.com/DhyaanKanoja11/Lantern)
+[![Glama](https://img.shields.io/badge/Glama-Quality%20Grade%20A-22c55e?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyeiIvPjwvc3ZnPg==&logoColor=white)](https://glama.ai/mcp/servers/DhyaanKanoja11/Lantern)
+
+</div>
+
+**[Lantern](https://github.com/DhyaanKanoja11/Lantern)** turns your AI assistant into a local network security analyst — scan active TCP listeners, trace every port back to the process or Docker container that owns it, detect wildcard exposure before it reaches production, and free occupied ports with one command.
+
+Built in Go. Ships as a standalone CLI and an MCP server that connects directly to Claude, Cursor, and any MCP-compatible client. Zero external network traffic — everything runs locally.
+
+```sh
+# Install
+brew install DhyaanKanoja11/lantern/lantern   # macOS / Linux
+irm https://raw.githubusercontent.com/DhyaanKanoja11/Lantern/main/install.ps1 | iex  # Windows
+
+# Connect to Claude Code
+claude mcp add lantern lantern mcp
+```
+
 <br/>
 
 ## 📊 GitHub Activity & Stats
@@ -86,19 +110,6 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=DhyaanKanoja11&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="100%"/>
 
 </div>
-
-<details>
-<summary>🔥 Contribution Snake (needs a one-time GitHub Action in this repo)</summary>
-
-<br/>
-
-Add <a href="https://github.com/Platane/snk">Platane/snk</a> as a scheduled workflow, then embed:
-
-```md
-![snake gif](https://raw.githubusercontent.com/DhyaanKanoja11/DhyaanKanoja11/output/github-contribution-grid-snake.svg)
-```
-
-</details>
 
 <br/>
 
@@ -116,6 +127,7 @@ I write to understand, not to perform.
 
 Only on work that has intent and discipline.
 
+- Go CLI tools or MCP servers for developer or security workflows
 - Python-based utilities or learning projects
 - Backend or database-heavy systems
 - Cybersecurity labs or small tools
@@ -129,6 +141,7 @@ If it's rushed, shallow, or trend-driven, I'll pass.
 
 <div align="center">
 
+![Go](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=7c3aed)
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=7c3aed)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=7c3aed)
 ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=7c3aed)
@@ -143,16 +156,6 @@ If it's rushed, shallow, or trend-driven, I'll pass.
 </div>
 
 <br/>
-
-## 🔗 Links
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhyaan-kanoja11/)
-[![Medium](https://img.shields.io/badge/Medium-7c3aed?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@dhyaandk11)
-[![Email](https://img.shields.io/badge/Email-7c3aed?style=flat-square&logo=gmail&logoColor=white)](mailto:dhyaandk11@gmail.com)
-
-</div>
 
 ---
 
