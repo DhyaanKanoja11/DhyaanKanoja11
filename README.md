@@ -86,9 +86,6 @@ claude mcp add lantern lantern mcp
 <a href="https://tryhackme.com/p/AnonYTiger">
   <img src="https://tryhackme-badges.s3.amazonaws.com/AnonYTiger.png" alt="TryHackMe - AnonYTiger" />
 </a>
-<a href="https://tryhackme.com/p/AnonYTiger">
-  <img src="https://raw.githubusercontent.com/SpikeTheDragon40k/SpikeTheDragon40k/master/assets/thm_propic.png" alt="TryHackMe Profile" height="80" />
-</a>
 
 </div>
 
