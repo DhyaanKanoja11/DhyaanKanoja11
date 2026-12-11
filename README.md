@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Dhyaan%20Dharmesh%20Kanoja&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Systems%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Open%20Source&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=BF91F3&background=0D1117&center=true&vCenter=true&width=900&height=50&lines=Understanding+systems+from+the+inside+out;Security+tooling+that+ships+%E2%80%94+not+just+studies;Learn+deliberately.+Build+with+intent." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=BD93F9&background=282A36&center=true&vCenter=true&width=900&height=50&lines=Understanding+systems+from+the+inside+out;Security+tooling+that+ships+%E2%80%94+not+just+studies;Learn+deliberately.+Build+with+intent." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -79,9 +79,16 @@ claude mcp add lantern lantern mcp
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DhyaanKanoja11&theme=tokyonight&hide_border=true&background=0D1117" width="70%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=DhyaanKanoja11&theme=dracula&hide_border=true&background=282A36" width="70%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DhyaanKanoja11&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="100%"/>
+<br/><br/>
+
+<a href="https://tryhackme.com/p/AnonYTiger">
+  <img src="https://tryhackme-badges.s3.amazonaws.com/AnonYTiger.png" alt="TryHackMe - AnonYTiger" />
+</a>
+<a href="https://tryhackme.com/p/AnonYTiger">
+  <img src="https://raw.githubusercontent.com/SpikeTheDragon40k/SpikeTheDragon40k/master/assets/thm_propic.png" alt="TryHackMe Profile" height="80" />
+</a>
 
 </div>
 
@@ -91,8 +98,8 @@ claude mcp add lantern lantern mcp
 
 I write to understand, not to perform.
 
-- **[Using MySQL Connector Python](https://medium.com/@dhyaandk11/using-mysql-connector-python-for-mysql-database-management-in-python-b8e1c44a18fc)**
-- **[Building a Cybersecurity Home Lab (Beginner Guide)](https://medium.com/@dhyaandk11/how-to-create-a-cybersecurity-home-lab-a-beginner-tutorial-for-students-fa86f1f053cd)**
+- **[Why Is My Local Service Exposed? I Built Lantern to Find the Root Cause](https://dhyaan11.hashnode.dev/why-is-my-local-service-exposed-i-built-lantern-to-find-the-root-cause)**
+- **[An Open Port Is a Symptom. The Real Question Is Who Exposed It.](https://medium.com/@dhyaandk11/an-open-port-is-a-symptom-the-real-question-is-who-exposed-it-4ba79e43348a?sharedUserId=dhyaandk11)**
 - **[Full Medium Profile →](https://medium.com/@dhyaandk11)**
 
 <br/>
@@ -135,7 +142,7 @@ If it's rushed, shallow, or trend-driven, I'll pass.
 
 <div align="center">
 
-*ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि । धियो यो नः प्रचोदयात् ॥*
+*"First solve the problem. Then, write the code." — John Johnson*
 
 **Learn deliberately. Build with intent. Skip shortcuts.**
 
