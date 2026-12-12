@@ -139,9 +139,9 @@ If it's rushed, shallow, or trend-driven, I'll pass.
 
 <div align="center">
 
-*"First solve the problem. Then, write the code." — John Johnson*
+*यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥*
 
-**Learn deliberately. Build with intent. Skip shortcuts.**
+**Where vision meets relentless execution, prosperity, victory, and growth are inevitable.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
