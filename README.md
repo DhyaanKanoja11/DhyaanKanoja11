@@ -139,9 +139,13 @@ If it's rushed, shallow, or trend-driven, I'll pass.
 
 <div align="center">
 
+*ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥*
+
+*कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।*
+
 *यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥*
 
-**Where vision meets relentless execution, prosperity, victory, and growth are inevitable.**
+**Where clarity of intellect, disciplined execution, and vision meet, prosperity and growth are inevitable.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
